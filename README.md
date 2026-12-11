@@ -1,4 +1,19 @@
-# Awesome Nepal Dev 🇳🇵
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
+
+  <h1>Awesome Nepal Dev 🇳🇵</h1>
+  <p><strong>A curated directory of open-source resources for Nepal's developer ecosystem</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Community%20Directory-334155?style=for-the-badge" alt="Community Directory"/>
+    <img src="https://img.shields.io/badge/status-community%20curated-64748B?style=for-the-badge" alt="Community curated"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/awesome-nepal-dev">Repository</a></p>
+
+</div>
+
+---
 
 A curated directory of open-source software, developer tools, datasets, documentation and technology communities built in Nepal or useful to Nepal's developer ecosystem.
 
