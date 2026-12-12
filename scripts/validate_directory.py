@@ -62,7 +62,12 @@ def main():
 
     content = README.read_text(encoding="utf-8")
 
-    if not content.startswith("# Awesome Nepal Dev"):
+    # The README currently uses an HTML-centered title block rather than
+    # a Markdown H1. Accept either form while still checking the title text.
+    if not (
+        content.startswith("# Awesome Nepal Dev")
+        or "<h1>Awesome Nepal Dev" in content
+    ):
         errors.append("README title is missing or incorrect.")
 
     for heading in REQUIRED_SECTIONS:

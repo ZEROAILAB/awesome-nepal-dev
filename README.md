@@ -95,6 +95,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## Curation Principles
 
+See [curation method](docs/curation-method.md) for the validator's scope and a consistent review checklist for new entries.
+
 - Prefer original sources over copied lists.
 - Keep descriptions factual and neutral.
 - Avoid duplicate links.
